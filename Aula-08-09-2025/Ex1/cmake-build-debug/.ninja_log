@@ -1,0 +1,17 @@
+# ninja log v6
+56	336	1757330617602885549	CMakeFiles/Ex1.dir/sources/main.cpp.o	7df1a76ffff6d041
+54	56	1757330617602885549	/home/jowse/Projetos/Estrutura-de-Dados1/Aula-08-09-2025/Ex1/cmake-build-debug/CMakeFiles/Ex1.dir/CXXModules.json	3dabf1ff4efc8a02
+54	56	1757330617602885549	CMakeFiles/Ex1.dir/sources/main.cpp.o.modmap	3dabf1ff4efc8a02
+54	56	1757330617602885549	CMakeFiles/Ex1.dir/CXX.dd	3dabf1ff4efc8a02
+0	54	1757330617545902669	CMakeFiles/Ex1.dir/sources/main.cpp.o.ddi	bfeb5dd9fdd937e9
+0	17	1757331799132330266	/home/jowse/Projetos/Estrutura-de-Dados1/Aula-08-09-2025/Ex1/cmake-build-debug/cmake_install.cmake	6b02d1f50374fabd
+0	17	1757331799132330266	build.ninja	6b02d1f50374fabd
+0	13	1757331799132330266	build.ninja	6b02d1f50374fabd
+0	13	1757331799132330266	/home/jowse/Projetos/Estrutura-de-Dados1/Aula-08-09-2025/Ex1/cmake-build-debug/cmake_install.cmake	6b02d1f50374fabd
+1	81	1757331799135468247	CMakeFiles/Ex1.dir/sources/ExemploTAD.cpp.o.ddi	d0796a4ee607c84c
+81	84	1757331799216349500	CMakeFiles/Ex1.dir/CXX.dd	dc1bf5a29c5266b2
+81	84	1757331799216349500	/home/jowse/Projetos/Estrutura-de-Dados1/Aula-08-09-2025/Ex1/cmake-build-debug/CMakeFiles/Ex1.dir/CXXModules.json	dc1bf5a29c5266b2
+81	84	1757331799216349500	CMakeFiles/Ex1.dir/sources/main.cpp.o.modmap	dc1bf5a29c5266b2
+81	84	1757331799216349500	CMakeFiles/Ex1.dir/sources/ExemploTAD.cpp.o.modmap	dc1bf5a29c5266b2
+84	449	1757331799219470633	CMakeFiles/Ex1.dir/sources/ExemploTAD.cpp.o	ca8292ea11829a3e
+449	489	1757331799583463279	Ex1	c1d31b6ae5cbdb29

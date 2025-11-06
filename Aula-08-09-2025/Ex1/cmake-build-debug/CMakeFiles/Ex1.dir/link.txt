@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/Ex1.dir/link.d CMakeFiles/Ex1.dir/sources/main.cpp.o CMakeFiles/Ex1.dir/sources/ExemploTAD.cpp.o -o Ex1
